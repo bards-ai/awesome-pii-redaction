@@ -59,6 +59,7 @@ PII appears wherever user input does - chat logs, support tickets, training corp
 - [PIICatcher](https://github.com/tokern/piicatcher) - Scans Postgres, Snowflake, Redshift, Athena, and BigQuery for PII. <img src="https://img.shields.io/github/stars/tokern/piicatcher?style=social" align="center">
 - [pdscan](https://github.com/ankane/pdscan) - Fast Go scanner for unencrypted personal data across DBs and files. <img src="https://img.shields.io/github/stars/ankane/pdscan?style=social" align="center">
 - [anjana](https://github.com/IFCA-Advanced-Computing/anjana) - Python implementations of k-anonymity, l-diversity, t-closeness. <img src="https://img.shields.io/github/stars/IFCA-Advanced-Computing/anjana?style=social" align="center">
+- [gulf-pii-scanner](https://github.com/usmanbilytica/gulf-pii-scanner) - Finds Saudi and UAE national IDs, Iqamas and GCC IBANs in CSV, TSV and Parquet columns with check-digit validation and Arabic-Indic digit support, plus a pre-commit hook and [GitHub Action](https://github.com/marketplace/actions/gulf-pii-guard) that block commits containing them. <img src="https://img.shields.io/github/stars/usmanbilytica/gulf-pii-scanner?style=social" align="center">
 
 ### Image, OCR & Documents
 
