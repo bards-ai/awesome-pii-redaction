@@ -80,6 +80,7 @@ PII appears wherever user input does - chat logs, support tickets, training corp
 - [CRATE](https://github.com/ucam-department-of-psychiatry/crate) - End-to-end clinical research-DB de-id pipeline. <img src="https://img.shields.io/github/stars/ucam-department-of-psychiatry/crate?style=social" align="center">
 - [medspaCy](https://github.com/medspacy/medspacy) - Clinical NLP toolkit, common substrate for PHI pipelines. <img src="https://img.shields.io/github/stars/medspacy/medspacy?style=social" align="center">
 - [Synthea](https://github.com/synthetichealth/synthea) - Synthetic FHIR/CCDA/CSV patient generator. <img src="https://img.shields.io/github/stars/synthetichealth/synthea?style=social" align="center">
+- [au-health-ndis-ai-privacy](https://github.com/jeremy665/au-health-ndis-ai-privacy) - Zero-dependency MIT Node.js CLI and ES module for deterministic pre-inference redaction of Australian Medicare (Mod-10 checksum), 16-digit IHI, and 9-digit NDIS identifiers plus Privacy Act 1988 and TGA SaMD guardrails. <img src="https://img.shields.io/github/stars/jeremy665/au-health-ndis-ai-privacy?style=social" align="center">
 
 ### Pseudonymization & Synthetic Data
 
