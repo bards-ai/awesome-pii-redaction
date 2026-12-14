@@ -59,6 +59,7 @@ PII appears wherever user input does - chat logs, support tickets, training corp
 - [PIICatcher](https://github.com/tokern/piicatcher) - Scans Postgres, Snowflake, Redshift, Athena, and BigQuery for PII. <img src="https://img.shields.io/github/stars/tokern/piicatcher?style=social" align="center">
 - [pdscan](https://github.com/ankane/pdscan) - Fast Go scanner for unencrypted personal data across DBs and files. <img src="https://img.shields.io/github/stars/ankane/pdscan?style=social" align="center">
 - [anjana](https://github.com/IFCA-Advanced-Computing/anjana) - Python implementations of k-anonymity, l-diversity, t-closeness. <img src="https://img.shields.io/github/stars/IFCA-Advanced-Computing/anjana?style=social" align="center">
+- [shtum](https://github.com/jakubro/shtum) - Python library and CLI that finds personal data and secrets in text, dataframes and files, and classifies each column from its name, its sibling columns and its values. <img src="https://img.shields.io/github/stars/jakubro/shtum?style=social" align="center">
 
 ### Image, OCR & Documents
 
