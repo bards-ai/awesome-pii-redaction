@@ -33,6 +33,7 @@ PII appears wherever user input does - chat logs, support tickets, training corp
 - [PIISA pii-extract-base](https://github.com/piisa/pii-extract-base) / [pii-process](https://github.com/piisa/pii-process) - Modular PII pipeline following the PIISA spec. <img src="https://img.shields.io/github/stars/piisa/pii-extract-base?style=social" align="center">
 - [thoughtworks/pii-anonymizer](https://github.com/thoughtworks/pii-anonymizer) - PII identification, anonymization, and de-anonymization. <img src="https://img.shields.io/github/stars/thoughtworks/pii-anonymizer?style=social" align="center">
 - [worka-ai/pii](https://github.com/worka-ai/pii) - Deterministic CPU-only PII library in Rust. <img src="https://img.shields.io/github/stars/worka-ai/pii?style=social" align="center">
+- [NanoRed Text Anonymizer](https://github.com/ZzJordan/nanored-text-anonymizer) - Browser-only, reversible pseudonymization of Spanish PII (DNI/NIE/CIF, IBAN, plates) before sending text to an LLM. <img src="https://img.shields.io/github/stars/ZzJordan/nanored-text-anonymizer?style=social" align="center">
 - [Faker](https://github.com/joke2k/faker) - Synthetic-data generator across 50+ locales. <img src="https://img.shields.io/github/stars/joke2k/faker?style=social" align="center">
 
 ### LLM Guardrails
