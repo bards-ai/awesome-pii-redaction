@@ -149,6 +149,7 @@ PII appears wherever user input does - chat logs, support tickets, training corp
 - [Babelscape/multinerd](https://huggingface.co/datasets/Babelscape/multinerd) - 3.35M rows, 10 languages, 15 entity types.
 - [urchade/synthetic-pii-ner-mistral-v1](https://huggingface.co/datasets/urchade/synthetic-pii-ner-mistral-v1) - LLM-synthesized PII training data (5 languages).
 - [bigcode/bigcode-pii-dataset](https://huggingface.co/datasets/bigcode/bigcode-pii-dataset) - 12k annotated code samples across 31 languages. Gated.
+- [DASTA German Business PII 500](https://huggingface.co/datasets/Dasta-GmbH/german-business-pii-500) - 250 matched pairs of synthetic German business texts with 900 annotated spans and a [reproducible comparison](https://www.dasta-gmbh.de/en/insights/privacy-study/) of contact fields versus prose.
 - [syntriq/german-pii-benchmark](https://huggingface.co/datasets/syntriq/german-pii-benchmark) - 687 synthetic German documents with 8,035 labelled spans across 19 Presidio entity types.
 - [Text Anonymization Benchmark (TAB)](https://github.com/NorskRegnesentral/text-anonymization-benchmark) - 1,268 ECHR cases annotated for evaluating anonymization. <img src="https://img.shields.io/github/stars/NorskRegnesentral/text-anonymization-benchmark?style=social" align="center">
 - [n2c2 / i2b2 De-identification](https://n2c2.dbmi.hms.harvard.edu/data-sets) - The de facto medical de-id benchmarks. DUA required.
