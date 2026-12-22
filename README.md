@@ -68,6 +68,7 @@ PII appears wherever user input does - chat logs, support tickets, training corp
 - [pydicom/deid](https://github.com/pydicom/deid) - DICOM header and pixel anonymization with policy-driven rules. <img src="https://img.shields.io/github/stars/pydicom/deid?style=social" align="center">
 - [dicognito](https://github.com/blairconrad/dicognito) - DICOM anonymizer that preserves study/series grouping. <img src="https://img.shields.io/github/stars/blairconrad/dicognito?style=social" align="center">
 - [doc_redaction](https://github.com/seanpedrick-case/doc_redaction) - GUI tool for redacting PDFs, images, Word, and CSV/XLSX. <img src="https://img.shields.io/github/stars/seanpedrick-case/doc_redaction?style=social" align="center">
+- [Swapshot](https://github.com/Devx-rgb-cmd/swapshot) - Browser tool that replaces PII in screenshots with stand-ins in a matching font, without uploading the image. <img src="https://img.shields.io/github/stars/Devx-rgb-cmd/swapshot?style=social" align="center">
 
 ### Healthcare / Clinical
 
