@@ -206,6 +206,8 @@ PII appears wherever user input does - chat logs, support tickets, training corp
 - [BigID](https://bigid.com/) / [Privacera](https://privacera.com/) / [Immuta](https://www.immuta.com/) / [OneTrust](https://www.onetrust.com/) - Enterprise privacy platforms.
 - [Snowflake Dynamic Data Masking](https://docs.snowflake.com/en/user-guide/security-column-ddm-intro) - Column-level masking in the warehouse.
 
+- [DataVeilAI](https://dataveilai.com/ai-prompt-scanner) - Free in-browser prompt scanner that flags API keys, credentials, and personal data before text is sent to an AI chat, with published best-effort detection limits.
+
 ## Papers
 
 ### Foundations
