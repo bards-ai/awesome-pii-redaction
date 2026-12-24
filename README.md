@@ -196,6 +196,7 @@ PII appears wherever user input does - chat logs, support tickets, training corp
 
 ## Hosted Services
 
+- [Allius](https://allius.app/developers) - Reversible redaction API, OpenAI-compatible proxy and MCP server for LLM apps and agents; swaps PII for realistic stand-ins and restores them in the reply.
 - [Amazon Comprehend PII](https://docs.aws.amazon.com/comprehend/latest/dg/how-pii.html) - 20+ entity types, English and Spanish.
 - [Google Cloud Sensitive Data Protection](https://cloud.google.com/security/products/sensitive-data-protection) - 200+ infoTypes.
 - [Azure AI Language PII](https://learn.microsoft.com/en-us/azure/ai-services/language-service/personally-identifiable-information/overview) - Cloud PII/PHI detection.
