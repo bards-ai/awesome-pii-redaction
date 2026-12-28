@@ -104,6 +104,7 @@ PII appears wherever user input does - chat logs, support tickets, training corp
 - [knowledgator/gliner-pii-base-v1.0](https://huggingface.co/knowledgator/gliner-pii-base-v1.0) - 60+ PII/PHI/PCI categories with ONNX FP16/UINT8.
 - [knowledgator/gliner-pii-edge-v1.0](https://huggingface.co/knowledgator/gliner-pii-edge-v1.0) - Edge-optimized GLiNER PII variant.
 - [betterdataai/PII_DETECTION_MODEL](https://huggingface.co/betterdataai/PII_DETECTION_MODEL) - Qwen2-0.5B causal LM, 7 languages, 29 PII tags.
+- [emretheus/callmedoe-pii](https://huggingface.co/emretheus/callmedoe-pii) - ModernBERT token classifier (140M) for 23 European languages that tells names from ordinary words by context, with a 141 MB ONNX int8 file for CPU and a [Claude Code plugin and Python library](https://github.com/emretheus/callmedoe) for reversible masking.
 - [Babelscape/wikineural-multilingual-ner](https://huggingface.co/Babelscape/wikineural-multilingual-ner) - General multilingual NER (mBERT) over 9 languages.
 - [Davlan/distilbert-base-multilingual-cased-ner-hrl](https://huggingface.co/Davlan/distilbert-base-multilingual-cased-ner-hrl) - DistilBERT NER over 10 high-resource languages.
 
