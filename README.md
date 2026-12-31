@@ -45,6 +45,7 @@ PII appears wherever user input does - chat logs, support tickets, training corp
 - [anonipy](https://github.com/eriknovak/anonipy) - LLM-powered anonymization with consistent pseudonymization. <img src="https://img.shields.io/github/stars/eriknovak/anonipy?style=social" align="center">
 - [anonLLM](https://github.com/fsndzomga/anonLLM) - Anonymizes prompts before they hit the API; reverses on response. <img src="https://img.shields.io/github/stars/fsndzomga/anonLLM?style=social" align="center">
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - LLM eval and red-team CLI; probes for PII leaks. <img src="https://img.shields.io/github/stars/promptfoo/promptfoo?style=social" align="center">
+- [agentest](https://github.com/srpadmanabhuni/agentest) - Pytest plugin that checks recorded AI agent traces for personal data leaks and related privacy failures.
 - [openai-guardrails-python](https://github.com/openai/openai-guardrails-python) - Drop-in OpenAI client wrapper with safety/PII guardrails. <img src="https://img.shields.io/github/stars/openai/openai-guardrails-python?style=social" align="center">
 - [pii-roundtrip](https://github.com/beskvladimir-create/pii-roundtrip) - Local reversible pseudonymization of Russian and UK English documents before LLM calls, with an [open benchmark](https://arxiv.org/abs/2610.34012) of existing PII tools. <img src="https://img.shields.io/github/stars/beskvladimir-create/pii-roundtrip?style=social" align="center">
 
